@@ -394,7 +394,7 @@ Build the executable package:
 Run the packaged application:
 
 ```bash
-java -jar target/kargo-takip-0.0.1-SNAPSHOT.jar
+java -jar target/cargo-tracking-system-0.0.1-SNAPSHOT.jar
 ```
 
 ## Development Notes
